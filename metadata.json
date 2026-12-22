@@ -1,0 +1,6 @@
+{
+  "name": "PollDesk",
+  "description": "A polling management system for creating, sharing, voting on, and analyzing polls with a Python SQLite backend and live CSV reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
